@@ -1,0 +1,47 @@
+name: EduBridge Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - "deploy/index.html"
+      - "deploy/LISENSI.txt"
+      - ".github/workflows/edubridge-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: edubridge-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Siapkan halaman dan atribusi
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s deploy/index.html
+          test -s deploy/LISENSI.txt
+          grep -q 'EduBridge Indonesia' deploy/index.html
+          mkdir -p "$RUNNER_TEMP/edubridge"
+          cp deploy/index.html deploy/LISENSI.txt "$RUNNER_TEMP/edubridge/"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/edubridge
+      - name: Terbitkan EduBridge
+        id: deployment
+        uses: actions/deploy-pages@v4
