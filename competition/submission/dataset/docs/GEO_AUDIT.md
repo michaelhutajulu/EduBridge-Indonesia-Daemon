@@ -1,0 +1,10 @@
+# Audit geospasial (16 Desember 2026)
+Raw: indonesia-geojson-topojson-maps-with-38-provinces-main.zip, commit archive 80aa4a90ac7eef5136eaa2b551b6aa5d198be27d. Repo: https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces
+Atribusi: denyherianto, Indonesia GeoJSON & TopoJSON Maps (38 Provinces), CC BY 4.0 (sesuai DATA_LICENSE.md dalam arsip). Diadaptasi oleh tim EduBridge untuk penamaan, join, dan perbaikan dua geometri. Batas disederhanakan untuk visualisasi, bukan batas resmi bersertifikat; sumber geometri primer tidak terverifikasi independen.
+- CRC ZIP lolos; sumber asli dan lisensi dipertahankan.
+- 38 feature; bbox (95.193546, -10.930172)–(141.020042, 5.907129); CRS WGS84 (EPSG:4326, longitude/latitude).
+- KODE_PROV 91 berulang 4 kali (Papua, Selatan, Tengah, Pegunungan), 92 berulang 2 kali (Barat, Barat Daya). Jangan gunakan kode ini untuk join. ID sumber dipertahankan sebagai metadata saja. Kunci kanonik: nama provinsi normalisasi; Daerah Istimewa Yogyakarta → DI YOGYAKARTA. 38/38 satu-ke-satu dengan statistik.
+- GDAL 3.10.3 ST_IsValid: 36/38 lolos awal, Papua Barat dan Maluku gagal. Jalankan ogr2ogr -makevalid -nlt MULTIPOLYGON. Simpan hanya geometri kedua feature tersebut; 36 geometri lain identik dengan sumber. Output 38/38 valid melalui ST_IsValid. Query pairwise intersection dengan ambang 0,0001 derajat kuadrat tidak menemukan pasangan; tidak membuktikan tidak adanya overlap kecil atau gap, dan bukan ukuran luas.
+- Data numerik baseline tidak dimodifikasi. 26 kolom statistik + 4 metadata per feature. Papua Selatan nilai APM PT tetap JSON null.
+- Reproduksi: python prepare_data.py menjalankan join (menggunakan artefak perbaikan yang disertakan). Bila perlu, python repair_geo_gdal.py memerlukan GDAL ogr2ogr; lalu python prepare_geo.py. Unit test ringan tanpa GDAL tidak menggantikan validasi topologi.
+- Plotly: locations=province, featureidkey=properties.province. Gunakan CSV untuk angka; geojson sebagai geometri. Filter warna/hover berdasarkan metric dan periode; urutan filter tidak mengubah denominator/normalisasi.

@@ -1,0 +1,30 @@
+test_derived (test_data.DataTests.test_derived) ... ok
+test_keys (test_data.DataTests.test_keys) ... ok
+test_missing (test_data.DataTests.test_missing) ... ok
+test_national (test_data.DataTests.test_national) ... ok
+test_poverty_source (test_data.DataTests.test_poverty_source) ... ok
+test_ranges (test_data.DataTests.test_ranges) ... ok
+test_rapor (test_data.DataTests.test_rapor) ... ok
+test_raw_files (test_data.DataTests.test_raw_files) ... ok
+test_apm_apk (test_education.EducationTests.test_apm_apk) ... ok
+test_dki_scope (test_education.EducationTests.test_dki_scope) ... ok
+test_ikhtisar (test_education.EducationTests.test_ikhtisar) ... ok
+test_map_merge (test_education.EducationTests.test_map_merge) ... ok
+test_merge_coverage (test_education.EducationTests.test_merge_coverage) ... ok
+test_no_unsupported_headcount (test_education.EducationTests.test_no_unsupported_headcount) ... ok
+test_scope (test_education.EducationTests.test_scope) ... ok
+test_source_hashes (test_education.EducationTests.test_source_hashes) ... ok
+test_teacher_match (test_education.EducationTests.test_teacher_match) ... ok
+test_teacher_ratio (test_education.EducationTests.test_teacher_ratio) ... ok
+test_archive (test_geo.GeoTests.test_archive) ... ok
+test_crosswalk (test_geo.GeoTests.test_crosswalk) ... ok
+test_data_values (test_geo.GeoTests.test_data_values) ... ok
+test_geometry_structure (test_geo.GeoTests.test_geometry_structure) ... ok
+test_inventory (test_geo.GeoTests.test_inventory) ... ok
+test_join_keys (test_geo.GeoTests.test_join_keys) ... ok
+test_repair_scope (test_geo.GeoTests.test_repair_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.192s
+
+OK

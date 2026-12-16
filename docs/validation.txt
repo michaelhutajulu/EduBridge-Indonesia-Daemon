@@ -1,0 +1,35 @@
+PASS 38 provinces; no null in core; one source-missing gender PT; 76 Rapor rows; matched all inputs.
+National: {'province': 'INDONESIA', 'aps_7_12_pct': 99.26, 'aps_13_15_pct': 96.37, 'aps_16_18_pct': 77.91, 'aps_19_23_pct': 27.06, 'rls_15plus_years': 9.49, 'poverty_mar_2026_pct': 8.07, 'poverty_sep_2025_pct': 8.25, 'apm_gender_ratio_sd': 99.61, 'apm_gender_ratio_smp': 100.04, 'apm_gender_ratio_sm': 104.07, 'apm_gender_ratio_pt': 144.31}
+Range: {'province': 'PAPUA TENGAH', 'aps_16_18_pct': 44.69} {'province': 'DI YOGYAKARTA', 'aps_16_18_pct': 92.67}
+Spearman:                       aps_16_18_pct  poverty_mar_2026_pct  dropout_sma_pct  dropout_smk_pct  rls_15plus_years
+aps_16_18_pct                 1.000                -0.354           -0.132           -0.470             0.691
+poverty_mar_2026_pct         -0.354                 1.000            0.502            0.652            -0.259
+dropout_sma_pct              -0.132                 0.502            1.000            0.778            -0.086
+dropout_smk_pct              -0.470                 0.652            0.778            1.000            -0.283
+rls_15plus_years              0.691                -0.259           -0.086           -0.283             1.000
+Sumut: [{'province': 'SUMATERA UTARA', 'aps_7_12_pct': 99.47, 'aps_13_15_pct': 97.24, 'aps_16_18_pct': 77.8, 'aps_19_23_pct': 26.29, 'rls_15plus_years': 10.34, 'dropout_sd_pct': 0.2465129674908936, 'dropout_smp_pct': 0.20123653290889165, 'dropout_sma_pct': 0.2650985684677303, 'dropout_smk_pct': 0.6560975278272333, 'dropout_sma_negeri_pct': 0.18814712709239412, 'dropout_sma_swasta_pct': 0.4021703085422385, 'dropout_smk_negeri_pct': 0.36, 'dropout_smk_swasta_pct': 0.9163079866092778, 'guru_sd_count': 105546, 'guru_smp_count': 43844, 'guru_sma_count': 23601, 'guru_smk_count': 20232, 'poverty_mar_2026_pct': 7.1, 'poverty_sep_2025_pct': 7.24, 'apm_gender_ratio_sd': 98.0, 'apm_gender_ratio_smp': 98.94, 'apm_gender_ratio_sm': 111.66, 'apm_gender_ratio_pt': 168.71, 'participation_gap_13_15_vs_16_18_pp': 19.44, 'not_currently_attending_16_18_pct': 22.2}]
+Rapor counts:         literacy_label_2025  numeracy_label_2025
+Baik                     21                    5
+Kurang                    8                    9
+Sedang                   47                   62
+PASS: 38/38 unique canonical province keys; two repaired geometries; all statistics joined.
+Original duplicate codes: {'91': 4, '92': 2}
+PASS 38 provinces, 76 teacher counts match XLSX, 400 Ikhtisar values match primary tables (38+overseas+national × 2 × 5).
+PASS totals, component sums, APK/APM rate rounding, DKI overseas reconciliation, 38 map join. APK may exceed 100.
+Merged dimensions: 38 75
+                          scope school_type  student_count  teacher_count  students_per_teacher
+                      INDONESIA         SMA      5438500.0       349087.0             15.579211
+                    LUAR NEGERI         SMA         1149.0          104.0             11.048077
+38 PROVINSI (TANPA LUAR NEGERI)         SMA      5437351.0       348983.0             15.580561
+                      INDONESIA         SMK      5079468.0       330049.0             15.390042
+                    LUAR NEGERI         SMK          243.0            6.0             40.500000
+38 PROVINSI (TANPA LUAR NEGERI)         SMK      5079225.0       330043.0             15.389586
+Top access context:                   aps_16_18_pct  population_16_18_2025_count  apm_sm_admin_2025_26_pct  sma_students_per_teacher  smk_students_per_teacher
+province                                                                                                                                  
+PAPUA TENGAH              44.69                        77736                     27.97                 16.842248                 12.459916
+PAPUA PEGUNUNGAN          51.37                        63151                     21.64                 18.348592                 18.882353
+PAPUA SELATAN             67.10                        35197                     43.80                 16.161254                 11.207576
+SULAWESI UTARA            71.78                       116663                     63.00                 14.348396                 10.346275
+GORONTALO                 72.17                        64268                     61.67                 15.636317                  8.349245
+sma: difference from published dropout percentage (pp), max 0.062932; retain published rate, do not derive from current headcount.
+smk: difference from published dropout percentage (pp), max 0.081980; retain published rate, do not derive from current headcount.

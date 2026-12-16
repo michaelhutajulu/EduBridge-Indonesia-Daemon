@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+competition/administration/
+competition/submission/final/
+competition/submission/submission.json
+deploy-baru/
+dataset-baru/
+*.log
+.DS_Store

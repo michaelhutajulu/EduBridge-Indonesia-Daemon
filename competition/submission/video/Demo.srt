@@ -1,0 +1,89 @@
+1
+00:00:00,000 --> 00:00:10,000
+Kami memetakan akses pendidikan menengah di 38 provinsi.
+Wilayah mana yang perlu dikaji lebih dahulu?
+
+2
+00:00:10,000 --> 00:00:20,000
+APS nasional usia 16–18 mencapai 77,91% pada 2026.
+Di Papua Tengah, hanya 44,69% kelompok usia ini yang bersekolah.
+
+3
+00:00:20,000 --> 00:00:30,000
+Selisih partisipasi dua kelompok usia mencapai 18,46 poin persentase.
+Angka ini membandingkan kelompok berbeda, tanpa melacak siswa yang sama.
+
+4
+00:00:30,000 --> 00:00:40,000
+Kami mengganti indikator ke putus sekolah SMK.
+Setiap jenjang memiliki persentase dan kelompok siswa sendiri.
+
+5
+00:00:40,000 --> 00:00:50,000
+Garis vertikal menandai APS nasional. Garis horizontal menandai
+median penduduk usia 16–18 tahun dari 38 provinsi.
+
+6
+00:00:50,000 --> 00:01:00,000
+Jawa Barat memiliki lebih dari 2,34 juta penduduk usia 16–18 pada 2025.
+APS 2026 sebesar 75,89%. Kedua sumber berbeda periode.
+
+7
+00:01:00,000 --> 00:01:10,000
+Korelasi kemiskinan dengan putus sekolah SMK mencapai 0,652.
+Hubungan antarprovinsi ini perlu ditelusuri di tingkat sekolah.
+
+8
+00:01:10,000 --> 00:01:20,000
+Kami mempersempit perbandingan ke wilayah Papua.
+Filter mengubah kelompok yang terlihat, sementara acuan nasional tetap.
+
+9
+00:01:20,000 --> 00:01:30,000
+Setiap titik mewakili satu provinsi. Korelasi ikut berubah
+ketika wilayah yang dipilih berubah. Periksa juga jumlah pengamatan.
+
+10
+00:01:30,000 --> 00:01:40,000
+Di Papua Pegunungan, persentase putus sekolah SMK mencapai 2,268%.
+Tabel memisahkan sekolah negeri dan swasta.
+
+11
+00:01:40,000 --> 00:01:50,000
+Kami membandingkan dua provinsi dengan APS rendah.
+Rasio siswa per guru hanya memberi konteks distribusi tenaga pendidik.
+
+12
+00:01:50,000 --> 00:02:00,000
+Kami mengusulkan penelusuran hambatan akses dan alasan siswa keluar.
+Setiap usulan mencantumkan pelaksana serta indikator pemantauan.
+
+13
+00:02:00,000 --> 00:02:10,000
+Bobot dasar memberi 60% pada kesenjangan akses,
+25% pada putus sekolah dan 15% pada kemiskinan.
+
+14
+00:02:10,000 --> 00:02:20,000
+Papua Pegunungan menempati urutan pertama dengan skor 89,38.
+Tabel menunjukkan sumbangan setiap indikator pada skor tersebut.
+
+15
+00:02:20,000 --> 00:02:30,000
+Urutan sebagian wilayah berubah ketika tujuan kajian bergeser.
+Untuk SMA, Provinsi Papua berada di posisi 16 pada bobot dasar.
+
+16
+00:02:30,000 --> 00:02:40,000
+Ketika bobot akses menjadi 80%, Papua berada di urutan 31.
+Kami tetap menggunakan 38 provinsi sebagai dasar normalisasi.
+
+17
+00:02:40,000 --> 00:02:50,000
+Saat retensi mendapat bobot 40%, Papua berada di urutan 8.
+Perubahan ini menunjukkan mengapa asumsi perlu dijelaskan.
+
+18
+00:02:50,000 --> 00:03:00,000
+Empat wilayah selalu masuk lima besar dalam ketiga skenario SMA.
+Gunakan rincian skor untuk menentukan kajian lapangan berikutnya.

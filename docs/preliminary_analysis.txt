@@ -1,0 +1,31 @@
+           province school_type             scenario  weight_access  weight_dropout  weight_poverty     score  rank
+   PAPUA PEGUNUNGAN         SMA             baseline             60              25              15 89.382893     1
+       PAPUA TENGAH         SMA             baseline             60              25              15 75.650558     2
+      PAPUA SELATAN         SMA             baseline             60              25              15 41.913911     3
+          GORONTALO         SMA             baseline             60              25              15 35.998503     4
+        PAPUA BARAT         SMA             baseline             60              25              15 33.295185     5
+   PAPUA PEGUNUNGAN         SMA access_only_emphasis             80              20               0 88.862026     1
+       PAPUA TENGAH         SMA access_only_emphasis             80              20               0 80.520446     2
+      PAPUA SELATAN         SMA access_only_emphasis             80              20               0 43.866325     3
+          GORONTALO         SMA access_only_emphasis             80              20               0 38.591299     4
+     SULAWESI UTARA         SMA access_only_emphasis             80              20               0 35.040976     5
+   PAPUA PEGUNUNGAN         SMA   retention_emphasis             40              40              20 91.412845     1
+       PAPUA TENGAH         SMA   retention_emphasis             40              40              20 61.040892     2
+      PAPUA SELATAN         SMA   retention_emphasis             40              40              20 34.978630     3
+          GORONTALO         SMA   retention_emphasis             40              40              20 32.377680     4
+NUSA TENGGARA TIMUR         SMA   retention_emphasis             40              40              20 30.385378     5
+   PAPUA PEGUNUNGAN         SMK             baseline             60              25              15 89.382893     1
+       PAPUA TENGAH         SMK             baseline             60              25              15 79.861366     2
+      PAPUA SELATAN         SMK             baseline             60              25              15 45.278230     3
+          GORONTALO         SMK             baseline             60              25              15 37.756836     4
+        PAPUA BARAT         SMK             baseline             60              25              15 36.671889     5
+   PAPUA PEGUNUNGAN         SMK access_only_emphasis             80              20               0 88.862026     1
+       PAPUA TENGAH         SMK access_only_emphasis             80              20               0 83.889093     2
+      PAPUA SELATAN         SMK access_only_emphasis             80              20               0 46.557780     3
+          GORONTALO         SMK access_only_emphasis             80              20               0 39.997965     4
+     SULAWESI BARAT         SMK access_only_emphasis             80              20               0 38.212617     5
+   PAPUA PEGUNUNGAN         SMK   retention_emphasis             40              40              20 91.412845     1
+       PAPUA TENGAH         SMK   retention_emphasis             40              40              20 67.778186     2
+      PAPUA SELATAN         SMK   retention_emphasis             40              40              20 40.361540     3
+        PAPUA BARAT         SMK   retention_emphasis             40              40              20 35.405979     4
+          GORONTALO         SMK   retention_emphasis             40              40              20 35.191012     5

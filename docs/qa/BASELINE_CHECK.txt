@@ -1,0 +1,76 @@
+.gitignore: OK
+MASTER_PROMPT_ASTRA.md: OK
+README.md: OK
+app/README.md: OK
+app/assets/README.md: OK
+app/components/README.md: OK
+app/pages/README.md: OK
+competition/guidebook/Guidebook AI Coding Dashboard Challenge 2026_Mahasiswa(1).pdf: OK
+competition/submission/README.md: OK
+data/external/education/README.md: OK
+data/external/education/apk-apm-paud-sd-smp-dan-sm-tahun-2025-2026-termasuk-madrasah-dan-sederajat-2026.pdf: OK
+data/external/education/extracted/ikhtisar_pdf_page_26.txt: OK
+data/external/education/extracted/ikhtisar_pdf_page_28.txt: OK
+data/external/education/ikhtisar-data-pendidikan-tahun-2025-2026-2026.pdf: OK
+data/external/education/statistik-sekolah-menengah-atas-sma-tahun-2025-2026-2026-sma-ma-sederajat.pdf: OK
+data/external/education/statistik-sekolah-menengah-kejuruan-smk-tahun-2025-2026-2026-smk-mak-sederajat.pdf: OK
+data/external/geospatial/DATA_LICENSE.md: OK
+data/external/geospatial/README.md: OK
+data/external/geospatial/geometry_repairs.geojson: OK
+data/external/geospatial/indonesia-38-provinces.geojson: OK
+data/external/geospatial/indonesia-geojson-topojson-maps-with-38-provinces-main.zip: OK
+data/external/geospatial/metadata.json: OK
+data/external/poverty_bps_table8.csv: OK
+data/external/sources/Persentase Penduduk Miskin Maret 2026 turun menjadi 807 persen.(1)2026-08-05(1).webp: OK
+data/external/sources/Persentase Penduduk Miskin Maret 2026 turun menjadi 807 persen.pdf: OK
+data/processed/education_age_2025.csv: OK
+data/processed/education_age_2025_with_national.csv: OK
+data/processed/education_resources_2025_26.csv: OK
+data/processed/education_resources_national.csv: OK
+data/processed/national_benchmark.csv: OK
+data/processed/province_analysis.csv: OK
+data/processed/province_analysis_map.geojson: OK
+data/processed/province_baseline.csv: OK
+data/processed/province_map.geojson: OK
+data/processed/province_map_crosswalk.csv: OK
+data/processed/rapor_sma_smk_labels.csv: OK
+data/raw/3d85ea3585174e578f6eabcb8e398743c59553ee676a21cb41d43011909f8256.xlsx: OK
+data/raw/72599bd78aed6caa9a10e98dea99c834c5ba2ba5eaaa24497b35001a5084b82e.xlsx: OK
+data/raw/7a7215ae4dde2db0cf73cb27da37eb60675b16e2d9a35767f0d66ead41ba0350.xlsx: OK
+data/raw/Angka Partisipasi Sekolah (APS) Menurut Provinsi dan Kelompok Umur, 2026.xlsx: OK
+data/raw/Rasio Angka Partisipasi Murni (APM) Perempuan_Laki-Laki Menurut Provinsi dan Jenjang Pendidikan, 2026.xlsx: OK
+data/raw/Rata-Rata Lama Sekolah Penduduk Umur 15 Tahun ke Atas Menurut Provinsi, 2026.xlsx: OK
+data/raw/data-rapor-pendidikan-indonesia-2025.xlsx: OK
+data/raw/jumlah-guru-per-jenjang-pendidikan-2025.xlsx: OK
+docs/ASTRA_HANDOFF.md: OK
+docs/DATA_DICTIONARY.md: OK
+docs/DATA_SOURCES.md: OK
+docs/DECISION_LOG.md: OK
+docs/GEO_AUDIT.md: OK
+docs/IMPLEMENTATION_SPEC.md: OK
+docs/SYSTEM_DESIGN.md: OK
+docs/V3_AUDIT_SUMMARY.md: OK
+docs/education_crosscheck.csv: OK
+docs/education_inventory.csv: OK
+docs/geospatial_inventory.csv: OK
+docs/input_inventory.csv: OK
+docs/preliminary_analysis.txt: OK
+docs/test_results.txt: OK
+docs/validation.txt: OK
+extract_poverty.py: OK
+notebooks/README.md: OK
+perbaikan.md: OK
+preliminary_analysis.py: OK
+prepare_data.py: OK
+prepare_education.py: OK
+prepare_geo.py: OK
+repair_geo_gdal.py: OK
+reports/figures/README.md: OK
+reports/preliminary_priority_scenarios.csv: OK
+requirements.txt: OK
+src/analytics/README.md: OK
+src/decision/README.md: OK
+src/visualization/README.md: OK
+tests/test_data.py: OK
+tests/test_education.py: OK
+tests/test_geo.py: OK

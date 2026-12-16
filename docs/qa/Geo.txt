@@ -1,0 +1,15 @@
+GDAL 3.10.3, released 2025/04/01
+INFO: Open of `data/processed/province_analysis_map.geojson'
+      using driver `GeoJSON' successful.
+
+Layer name: SELECT
+Geometry: None
+Feature Count: 1
+Layer SRS WKT:
+(unknown)
+n: Integer (0.0)
+valid_count: Integer (0.0)
+OGRFeature(SELECT):0
+  n (Integer) = 38
+  valid_count (Integer) = 38
+

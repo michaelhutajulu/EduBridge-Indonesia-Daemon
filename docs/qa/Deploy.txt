@@ -1,0 +1,33 @@
+PASS SHA-256 | 44 berkas dalam deploy
+No broken requirements found.
+HTML deployment = HTML root
+test_all_reference (test_engine.DecisionTests.test_all_reference) ... ok
+test_constant_and_increase (test_engine.DecisionTests.test_constant_and_increase) ... ok
+test_data_claims (test_engine.DecisionTests.test_data_claims) ... ok
+test_evidence (test_engine.DecisionTests.test_evidence) ... ok
+test_filter_and_scope (test_engine.DecisionTests.test_filter_and_scope) ... ok
+test_no_missing_scores (test_engine.DecisionTests.test_no_missing_scores) ... ok
+test_regional_papua_sensitivity (test_engine.DecisionTests.test_regional_papua_sensitivity) ... ok
+test_rho_small_tie_constant (test_engine.DecisionTests.test_rho_small_tie_constant) ... ok
+test_runtime_json (test_engine.DecisionTests.test_runtime_json) ... ok
+test_score_increases_fixed_extremes (test_engine.DecisionTests.test_score_increases_fixed_extremes) ... ok
+test_stable_candidates (test_engine.DecisionTests.test_stable_candidates) ... ok
+test_static_rebuild (test_engine.DecisionTests.test_static_rebuild) ... ok
+test_tie_deterministic (test_engine.DecisionTests.test_tie_deterministic) ... ok
+test_totals_range (test_engine.DecisionTests.test_totals_range) ... ok
+test_weighted_reference (test_engine.DecisionTests.test_weighted_reference) ... ok
+test_weights (test_engine.DecisionTests.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.408s
+
+OK
+
+real	0m2.816s
+user	0m5.444s
+sys	0m0.526s
+Chromium 158.0.8127.0
+Render Streamlit 4.01 s
+PASS server | 4 views x 3 widths, 228 score/rank regressions, CSV, filters, empty states, map, zoom, source, reset, reload. JS exceptions: 0
+Render HTML 0.57 s
+PASS offline | 4 views x 3 widths, 228 score/rank regressions, CSV, filters, empty states, map, zoom, source, reset, reload. JS exceptions: 0

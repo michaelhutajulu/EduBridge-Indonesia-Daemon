@@ -1,0 +1,56 @@
+      Kementerian Pendidikan Dasar dan Menengah
+ Tabel 5                  Data Pokok Pendidikan Sekolah Menengah Atas Tiap
+                          Provinsi Tahun 2025/2026
+
+                                                                                                      Kepala
+                                 Satuan          Peserta Didik      Peserta
+No             Provinsi                                                             Lulusan         Sekolah &
+                               Pendidikan           Baru             Didik
+                                                                                                     Pendidik
+(1)                 (2)            (3)                (4)             (5)             (6)              (7)
+1     Aceh                                553           48.594         142.827          44.937               14.407
+2     Sumatera Utara                     1.078         131.518         391.554         127.957               24.581
+3     Sumatera Barat                      359           57.464         161.181          50.777               10.804
+4     Riau                                496           62.813         183.820          56.498               12.643
+5     Jambi                               257           29.244          85.441          26.655                5.951
+6     Sumatera Selatan                    620           76.372         226.406          71.784               15.587
+7     Bengkulu                            153           19.205          56.769          18.060                4.375
+8     Lampung                             536           64.668         185.714          57.889               12.727
+9     Kep. Bangka Belitung                 83           11.831          34.268          10.387                1.962
+10    Kepulauan Riau                      175           19.721          60.034          18.970                3.905
+11    DKI Jakarta                         510           61.530         186.461          63.961               11.983
+12    Jawa Barat                         1.858         314.061         870.358         275.476               45.496
+13    Jawa Tengah                         874          158.683         467.905         150.240               26.293
+14    DI Yogyakarta                       179           21.371          63.238          20.719                4.076
+15    Jawa Timur                         1.511         189.737         559.378         183.569               34.645
+16    Banten                              618           76.381         228.323          75.136               13.342
+17    Bali                                158           28.344          87.283          32.899                5.831
+18    Nusa Tenggara Barat                 389           43.095         124.856          39.723               10.551
+19    Nusa Tenggara Timur                 624           65.632         195.689          67.495               17.167
+20    Kalimantan Barat                    477           47.919         135.912          42.572                8.985
+21    Kalimantan Tengah                   252           22.048          64.519          20.254                5.261
+22    Kalimantan Selatan                  212           24.625          71.349          22.269                5.201
+23    Kalimantan Timur                    240           30.362          87.058          27.035                5.786
+24    Kalimantan Utara                     73               7.219       20.546              6.205             1.511
+25    Sulawesi Utara                      227           20.463          61.282          20.603                4.467
+26    Sulawesi Tengah                     239           25.768          77.820          26.214                5.918
+27    Sulawesi Selatan                    617           76.310         225.822          76.691               16.035
+28    Sulawesi Tenggara                   318           30.978          92.004          31.019                9.395
+29    Gorontalo                            71               9.982       30.225          10.013                2.003
+30    Sulawesi Barat                       95           10.277          30.120              9.923             2.478
+31    Maluku                              295           22.973          68.503          23.110                6.650
+32    Maluku Utara                        219           14.570          43.460          14.984                3.940
+33    Papua                               119           12.197          35.622          10.342                2.382
+34    Papua Barat                          71               6.594       18.017              5.276             1.410
+35    Papua Selatan                        40               5.146       14.432              3.892              932
+36    Papua Tengah                         60               5.997       18.577              4.999             1.162
+37    Papua Pegunungan                     72               5.316       15.633              4.444              907
+38    Papua Barat Daya                     82               5.155       14.945              4.701             1.501
+39    Luar Negeri                          12                370            1.149            325               109
+      Indonesia                     14.822           1.864.533       5.438.500       1.758.003          362.359
+
+
+
+
+10
+

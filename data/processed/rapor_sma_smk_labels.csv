@@ -1,0 +1,77 @@
+province,school_type,literacy_label_2025,literacy_change_label,numeracy_label_2025,numeracy_change_label
+ACEH,SMK Umum,Sedang,Turun,Sedang,Turun
+ACEH,SMA Umum,Sedang,Naik,Sedang,Turun
+BALI,SMK Umum,Baik,Turun,Sedang,Turun
+BALI,SMA Umum,Baik,Naik,Baik,Turun
+BANTEN,SMK Umum,Sedang,Naik,Sedang,Turun
+BANTEN,SMA Umum,Baik,Turun,Sedang,Turun
+BENGKULU,SMK Umum,Sedang,Naik,Sedang,Turun
+BENGKULU,SMA Umum,Sedang,Turun,Sedang,Turun
+DI YOGYAKARTA,SMK Umum,Baik,Turun,Sedang,Turun
+DI YOGYAKARTA,SMA Umum,Baik,Turun,Baik,Turun
+DKI JAKARTA,SMK Umum,Baik,Turun,Sedang,Turun
+DKI JAKARTA,SMA Umum,Baik,Turun,Baik,Turun
+GORONTALO,SMK Umum,Sedang,Naik,Sedang,Turun
+GORONTALO,SMA Umum,Sedang,Naik,Sedang,Turun
+JAMBI,SMK Umum,Sedang,Naik,Sedang,Turun
+JAMBI,SMA Umum,Sedang,Turun,Sedang,Turun
+JAWA BARAT,SMK Umum,Sedang,Turun,Sedang,Turun
+JAWA BARAT,SMA Umum,Baik,Turun,Sedang,Turun
+JAWA TENGAH,SMK Umum,Baik,Turun,Sedang,Turun
+JAWA TENGAH,SMA Umum,Baik,Turun,Baik,Turun
+JAWA TIMUR,SMK Umum,Sedang,Naik,Sedang,Turun
+JAWA TIMUR,SMA Umum,Baik,Naik,Sedang,Turun
+KALIMANTAN BARAT,SMK Umum,Sedang,Turun,Sedang,Turun
+KALIMANTAN BARAT,SMA Umum,Sedang,Turun,Sedang,Turun
+KALIMANTAN SELATAN,SMK Umum,Baik,Naik,Sedang,Turun
+KALIMANTAN SELATAN,SMA Umum,Baik,Naik,Sedang,Turun
+KALIMANTAN TENGAH,SMK Umum,Sedang,Turun,Sedang,Turun
+KALIMANTAN TENGAH,SMA Umum,Sedang,Naik,Sedang,Turun
+KALIMANTAN TIMUR,SMK Umum,Baik,Turun,Sedang,Turun
+KALIMANTAN TIMUR,SMA Umum,Baik,Turun,Sedang,Turun
+KALIMANTAN UTARA,SMK Umum,Sedang,Turun,Sedang,Turun
+KALIMANTAN UTARA,SMA Umum,Baik,Turun,Sedang,Turun
+KEPULAUAN BANGKA BELITUNG,SMK Umum,Sedang,Turun,Sedang,Turun
+KEPULAUAN BANGKA BELITUNG,SMA Umum,Baik,Turun,Baik,Turun
+KEPULAUAN RIAU,SMK Umum,Baik,Turun,Sedang,Turun
+KEPULAUAN RIAU,SMA Umum,Baik,Turun,Sedang,Turun
+LAMPUNG,SMK Umum,Sedang,Turun,Sedang,Turun
+LAMPUNG,SMA Umum,Sedang,Naik,Sedang,Turun
+MALUKU,SMK Umum,Kurang,Turun,Kurang,Turun
+MALUKU,SMA Umum,Sedang,Turun,Sedang,Turun
+MALUKU UTARA,SMK Umum,Kurang,Turun,Kurang,Naik
+MALUKU UTARA,SMA Umum,Kurang,Naik,Kurang,Turun
+NUSA TENGGARA BARAT,SMK Umum,Sedang,Turun,Sedang,Turun
+NUSA TENGGARA BARAT,SMA Umum,Sedang,Turun,Sedang,Turun
+NUSA TENGGARA TIMUR,SMK Umum,Sedang,Turun,Sedang,Turun
+NUSA TENGGARA TIMUR,SMA Umum,Sedang,Turun,Sedang,Turun
+PAPUA,SMK Umum,Sedang,Naik,Sedang,Naik
+PAPUA,SMA Umum,Sedang,Turun,Sedang,Turun
+PAPUA BARAT,SMK Umum,Sedang,Turun,Kurang,Turun
+PAPUA BARAT,SMA Umum,Sedang,Naik,Sedang,Naik
+PAPUA BARAT DAYA,SMK Umum,Sedang,Turun,Sedang,Naik
+PAPUA BARAT DAYA,SMA Umum,Sedang,Turun,Sedang,Turun
+PAPUA PEGUNUNGAN,SMK Umum,Kurang,Turun,Kurang,Naik
+PAPUA PEGUNUNGAN,SMA Umum,Kurang,Turun,Kurang,Naik
+PAPUA SELATAN,SMK Umum,Kurang,Turun,Kurang,Turun
+PAPUA SELATAN,SMA Umum,Kurang,Turun,Kurang,Turun
+PAPUA TENGAH,SMK Umum,Kurang,Turun,Kurang,Turun
+PAPUA TENGAH,SMA Umum,Sedang,Naik,Sedang,Naik
+RIAU,SMK Umum,Sedang,Turun,Sedang,Turun
+RIAU,SMA Umum,Baik,Turun,Sedang,Turun
+SULAWESI BARAT,SMK Umum,Sedang,Turun,Sedang,Turun
+SULAWESI BARAT,SMA Umum,Sedang,Turun,Sedang,Turun
+SULAWESI SELATAN,SMK Umum,Sedang,Turun,Sedang,Turun
+SULAWESI SELATAN,SMA Umum,Sedang,Turun,Sedang,Turun
+SULAWESI TENGAH,SMK Umum,Sedang,Turun,Sedang,Turun
+SULAWESI TENGAH,SMA Umum,Sedang,Turun,Sedang,Turun
+SULAWESI TENGGARA,SMK Umum,Sedang,Turun,Sedang,Turun
+SULAWESI TENGGARA,SMA Umum,Sedang,Turun,Sedang,Turun
+SULAWESI UTARA,SMK Umum,Sedang,Turun,Sedang,Turun
+SULAWESI UTARA,SMA Umum,Sedang,Turun,Sedang,Turun
+SUMATERA BARAT,SMK Umum,Sedang,Turun,Sedang,Turun
+SUMATERA BARAT,SMA Umum,Baik,Turun,Sedang,Turun
+SUMATERA SELATAN,SMK Umum,Sedang,Turun,Sedang,Turun
+SUMATERA SELATAN,SMA Umum,Sedang,Naik,Sedang,Turun
+SUMATERA UTARA,SMK Umum,Sedang,Turun,Sedang,Turun
+SUMATERA UTARA,SMA Umum,Sedang,Naik,Sedang,Turun

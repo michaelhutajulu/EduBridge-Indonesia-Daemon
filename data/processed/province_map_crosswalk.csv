@@ -1,0 +1,39 @@
+province,source_province,source_code,source_id,geometry_repaired
+ACEH,Aceh,11,11,False
+BALI,Bali,51,51,False
+BANTEN,Banten,36,36,False
+BENGKULU,Bengkulu,17,17,False
+DI YOGYAKARTA,Daerah Istimewa Yogyakarta,34,34,False
+DKI JAKARTA,DKI Jakarta,31,31,False
+GORONTALO,Gorontalo,75,75,False
+JAMBI,Jambi,15,15,False
+JAWA BARAT,Jawa Barat,32,32,False
+JAWA TENGAH,Jawa Tengah,33,33,False
+JAWA TIMUR,Jawa Timur,35,35,False
+KALIMANTAN BARAT,Kalimantan Barat,61,61,False
+KALIMANTAN SELATAN,Kalimantan Selatan,63,63,False
+KALIMANTAN TENGAH,Kalimantan Tengah,62,62,False
+KALIMANTAN TIMUR,Kalimantan Timur,64,64,False
+KALIMANTAN UTARA,Kalimantan Utara,65,65,False
+KEPULAUAN BANGKA BELITUNG,Kepulauan Bangka Belitung,19,19,False
+KEPULAUAN RIAU,Kepulauan Riau,21,21,False
+LAMPUNG,Lampung,18,18,False
+MALUKU,Maluku,81,81,True
+MALUKU UTARA,Maluku Utara,82,82,False
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,52,52,False
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,53,53,False
+PAPUA,Papua,91,91-A,False
+PAPUA BARAT,Papua Barat,92,92-A,True
+PAPUA BARAT DAYA,Papua Barat Daya,92,92-B,False
+PAPUA PEGUNUNGAN,Papua Pegunungan,91,91-B,False
+PAPUA SELATAN,Papua Selatan,91,91-C,False
+PAPUA TENGAH,Papua Tengah,91,91-D,False
+RIAU,Riau,14,14,False
+SULAWESI BARAT,Sulawesi Barat,76,76,False
+SULAWESI SELATAN,Sulawesi Selatan,73,73,False
+SULAWESI TENGAH,Sulawesi Tengah,72,72,False
+SULAWESI TENGGARA,Sulawesi Tenggara,74,74,False
+SULAWESI UTARA,Sulawesi Utara,71,71,False
+SUMATERA BARAT,Sumatera Barat,13,13,False
+SUMATERA SELATAN,Sumatera Selatan,16,16,False
+SUMATERA UTARA,Sumatera Utara,12,12,False
